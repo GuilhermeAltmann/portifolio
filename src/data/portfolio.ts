@@ -11,6 +11,8 @@ export interface EditorialEntry {
   description: string;
   href: string;
   badge?: string;
+  isInternal?: boolean;
+  ctaLabel?: string;
 }
 
 export interface MentorshipSession {
@@ -82,6 +84,24 @@ export const PROJECTS_DATA = {
     href: SITE_CONFIG.links.github,
   },
   entries: [
+    {
+      meta: "Aplicativo desktop · Rust + Iced 0.14",
+      badge: "v0.0.1 · Prints & Downloads",
+      title: "New Git — Visual Git Control Center",
+      description:
+        "Cliente Git desktop multiplataforma 100% em Rust com árvore DAG em GPU, projetado para supervisionar agentes de IA em tempo real com Radar de Agentes, Session Range Review (Blast Radius + Squash/Rollback), Worktrees em multi-abas e Time-Machine de reflog.",
+      href: "/projetos/new-git",
+      isInternal: true,
+      ctaLabel: "Explorar página, prints e downloads",
+    },
+    {
+      meta: "Engine de containers · Go & C",
+      badge: "Documentação interativa",
+      title: "Navio — Container Engine & Runtime",
+      description:
+        "Engine e runtime de containers construída do zero: runtime de baixo nível em C (conves) com isolamento via namespaces, pivot_root, cgroups v2, capabilities e seccomp, integrado à CLI e orquestrador em Go (navio) com OCI Registry v2, OverlayFS, Dockerfile builder, volumes e compose.",
+      href: "https://navio-puce.vercel.app",
+    },
     {
       meta: "Projeto pessoal · Código aberto",
       title: "Agente de refinamento",
