@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "node --test --experimental-strip-types src/services/medium-rss.test.ts"
+    "test": "node --test --experimental-strip-types src/services/medium-rss.test.ts src/lib/platform.test.ts"
   },
   "dependencies": {
     "@oddbird/popover-polyfill": "^0.5.0",
